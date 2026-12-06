@@ -24,7 +24,7 @@ pip install onnxsim
 
 ## الكلمات اللي بتضيفها
 
-**1263 عنصراً عربياً** (الدوال: 1133، الثوابت: 130).
+**1255 عنصراً عربياً** (الدوال: 1125، الثوابت: 130).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -47,14 +47,6 @@ pip install onnxsim
 | `ونكسيم_اكتيفاتيون_سينسيتيفيتي_جمّع_نوديس` | `onnxsim.activation_sensitivity.group_nodes` | دالة |
 | `ونكسيم_اكتيفاتيون_سينسيتيفيتي_سيرتش_اكتيفاتيون_بريسيسيون_فور_بودجيت` | `onnxsim.activation_sensitivity.search_activation_precision_for_budget` | دالة |
 | `ونكسيم_اكتيفاتيون_سينسيتيفيتي_يستيمات_جمّع_ماكس` | `onnxsim.activation_sensitivity.estimate_group_macs` | دالة |
-| `ونكسيم_اكوراسي_اكوراسي_أسقط_ريبورت` | `onnxsim.accuracy.AccuracyDropReport` | دالة |
-| `ونكسيم_اكوراسي_اوتبوت_اكوراسي_إحصاءات` | `onnxsim.accuracy.OutputAccuracyStats` | دالة |
-| `ونكسيم_اكوراسي_ريكوميند_كوانتيزاتيون` | `onnxsim.accuracy.recommend_quantization` | دالة |
-| `ونكسيم_اكوراسي_كوانتيز` | `onnxsim.accuracy.quantize` | دالة |
-| `ونكسيم_اكوراسي_كوانتيز_اوتو` | `onnxsim.accuracy.quantize_auto` | دالة |
-| `ونكسيم_اكوراسي_كوانتيزاتيون_إعداد` | `onnxsim.accuracy.QuantizationConfig` | دالة |
-| `ونكسيم_اكوراسي_كوانتيزاتيون_ريكومينداتيون` | `onnxsim.accuracy.QuantizationRecommendation` | دالة |
-| `ونكسيم_اكوراسي_ميسور_اكوراسي_أسقط` | `onnxsim.accuracy.measure_accuracy_drop` | دالة |
 | `ونكسيم_انحياز_كوريكتيون_كوريكت_انحياز` | `onnxsim.bias_correction.correct_bias` | دالة |
 | `ونكسيم_انحياز_كوريكتيون_كوريكت_سباتيال_انحياز` | `onnxsim.bias_correction.correct_spatial_bias` | دالة |
 | `ونكسيم_اوتلير_سوبريسيون_ابلي_اوتلير_سوبريسيون` | `onnxsim.outlier_suppression.apply_outlier_suppression` | دالة |
