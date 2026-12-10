@@ -3,7 +3,7 @@
  "package": "onnxsim",
  "version": "1.0.0",
  "title": "مكتبة onnxsim للغة APL",
- "description": "مكتبة onnxsim للغة APL. كلمات عربية للغة APL تلف حزمة onnxsim.",
+ "description": "تبسيط نماذج ONNX بأسماء عربية: إسقاط العُقد وتكميمها.",
  "entry": "onnxsim_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
